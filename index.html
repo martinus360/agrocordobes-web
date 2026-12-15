@@ -375,9 +375,24 @@
       </div>
       <div class="widget-box" style="padding:4px;">
         <iframe
+          id="dolar-frame"
           class="dolar-frame"
-          src="https://www.cotizacion-dolar.com.ar/recursos-webmaster/promedios/cotizacion-argentina-adaptable.php"
           frameborder="0" scrolling="no" title="Cotización del dólar"></iframe>
+        <script>
+          // El navegador guardaba en caché la página del widget y mostraba
+          // la cotización vieja. Le sumamos un parámetro que cambia cada
+          // 30 minutos para que siempre pida la cotización del día, y la
+          // recargamos si la pestaña queda abierta.
+          (function () {
+            var base = "https://www.cotizacion-dolar.com.ar/recursos-webmaster/promedios/cotizacion-argentina-adaptable.php";
+            var frame = document.getElementById("dolar-frame");
+            function cargar() {
+              frame.src = base + "?t=" + Math.floor(Date.now() / 1800000);
+            }
+            cargar();
+            setInterval(cargar, 1800000);
+          })();
+        </script>
       </div>
       <div class="widget-box" style="padding:4px;">
         <div class="tradingview-widget-container">
