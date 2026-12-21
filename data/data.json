@@ -1,46 +1,256 @@
 {
-  "actualizado": "2026-12-20T16:37:19.389Z",
+  "actualizado": "2026-12-21T20:40:55.814Z",
   "top3": [
     {
-      "titulo": "Clima en Córdoba: cómo seguirá el tiempo este domingo 20 de diciembre",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHZiN0lNV0p3TVhfaV9OZEdxNVJ4R2NVd0Vtci1FZjFOc3ZRaGZjbk1vNnN1b19UN1NqcmY0bGtCU2Y2dFEteE9QU1RVdUpBS2FuMGMtSlZTTVFROWtORi1EU2t4enl4dFNIb2tHU1kwQkJ1QmdWYnpKWXZ3Wm03YlNUV0EzRTE5TnVXVmEyYlFibE5PeWZfek5oV25rTm5WZW8wQ0xZYUU1QmxFQjNPazlUSdIBuAFBVV95cUxOLVI5OWZkTU5YT1BObUhjbXZxcnRVMDk2UmI4MWNaRmNVVDlsX0prLWNpWGNuaE5QUWgxMjNpazA0T0s1c191eFNXY2NQYWtPTzNhUFNqemc5dXZ2ZnpLS2RmbXpCb2N1elZXVlJMdzQ0bGJYbW4zbmpleU00NkNhZHVVZWdyT3lybTBoem9yQWZYakxqQy1UR005ZW1jRjJEcF9FOTNWV0hJNlVycllQNEJsQ2VudUpI?oc=5",
-      "fuente": "Cadena 3 Argentina",
-      "categoria": "Clima",
-      "bajada": "Clima en Córdoba: cómo seguirá el tiempo este domingo 20 de diciembre&nbsp;&nbsp;",
-      "fecha": "2026-12-20T15:07:02.000Z",
-      "imagen": "https://images-tools.cadena3.com/tools/r/a236edae-dd71-4947-aba9-7113071bdcb4.jpg?width=1200&height=800",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Fuerte entusiasmo en la industria del etanol cordobesa por la nueva ley: desarrollo, inversión y \"una nueva cancha de juego\"",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNemlDVmRIUVlGbUFfVEZQRjRZLXRIRkE2OWxuNnBUVE5MS0JCRW5KcXpSa3ZidnQ2N1VqOHp6dUNiTGxiaVhia1Z6bjVKSHBSMnFCT3pRSFYzNFFoM1pMN1dmR0hGWkJyZjE1ZXZIN1k4d09zX05LOE9RRV8wNko4eGhTMGRpVlNDS0NDeEJQZ3pEdG43RGRvblp5dndGSWxnaGNDWDRkR2pCOC0yUVIybFBhSHk4dXZJd2M2MlVTR1FqdVJwY2NjWnlnLWVGQVZ2T1A4bGZJMFI4M285SGc2R2pwR1NHUdIB6wFBVV95cUxPME5zMWxaYWNmSExKQ0pNcmJjRnZVeFNQTVVTcjBqTktpbjRYZzB3YWN0LU15ZnltTkl0dHhyaUduM3Q5M0JuYndmX05UdE9NUXJFem1xS2ZSRFRiMkdDMURxRXRuMGJ0Q0E0anJ1eEs3b2IyNW1HQWdLcVg5YkVTQTdQZUlfVldSVjRYcjJUWmp6dXhrbGFLa0tHc21wNmt1bjhWNG5WazNrWG5JYk9ZcG5vY0tQMTFHSzF4My10M1oxTy1qUDNqVURmWkQyNnYxODNrd0oxZk9JQXFiTS12S2JteHVSWTBQcWg0?oc=5",
-      "fuente": "puntal.com.ar",
-      "categoria": "Agricultura",
-      "bajada": "Fuerte entusiasmo en la industria del etanol cordobesa por la nueva ley: desarrollo, inversión y \"una nueva cancha de juego\"&nbsp;&nbsp;",
-      "fecha": "2026-12-20T13:35:00.000Z",
-      "imagen": "https://media.puntal.com.ar/p/1b6adfc88c265ebe3babaaa5fe017b0c/adjuntos/270/imagenes/001/629/0001629068/1200x675/smart/whatsapp-image-2026-12-20-at-093430.jpeg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 20 diciembre 2026",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW5ySWNwbkc1YmZnajFpeWxkRmVTYTd4VktUN0loN1FORlc0Sm5ZQ3FYY0dmTXVWbzRYZnZvd2dpa0YzWHoyT0I4MzVUemg2VnR4NEFFeW1MRU9Db3J5cTl6YjRqdGFLdjFyYnBLOHNYZ1RrYXBQNHZoOExYMVlpaEFldjNleTR1b2FVenhvbDlUTzA?oc=5",
+      "titulo": "Trenes de cargas: sin las agroexportadoras, cuatro empresas competirán por la concesión a 50 años",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGNZNXM2eENqMXJiRzBQYk1YTUxGNDQ3bUlzYmZBVDJzOTN6emhwZmswQTR3Wm1rQXNXeU0zUTFMNFJsZEg3OGhndG92ZHIwQjAybDI1NGR1Y2p3d0RWQWc1VEFMeUlTNnRYTmdOZzJ2dXBTbzFoNzJCTjJsTWFxLWxHN2Z6Q2Jnd2F0MWVWd1Z4TzR6cm9LMFBxV0dXRkZtb3FjT0lPaHFxMVNyQ3V6bFRuZXpVeGFfc25KRHNSSXJReVU?oc=5",
       "fuente": "Infocampo",
-      "categoria": "Mercados & Cotizaciones",
-      "bajada": "Dólar blue: a cuánto cotizan hoy en Córdoba 20 diciembre 2026&nbsp;&nbsp;",
-      "fecha": "2026-12-20T13:10:06.000Z",
-      "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2025/04/dolarmep.jpg",
+      "categoria": "Agricultura",
+      "bajada": "Trenes de cargas: sin las agroexportadoras, cuatro empresas competirán por la concesión a 50 años&nbsp;&nbsp;",
+      "fecha": "2026-12-21T19:31:22.000Z",
+      "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2021/09/trenes-cargas-argentinos.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Burro Grande 44: el robot agrícola autónomo que trabaja en el campo y fue elegido entre los mejores inventos de 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ1FrWGplUjlHU3R2VG9aVXBtUmpTamdlNk1uMGYtSS1ZbVB1U1BMTG5uTnhrVVg0SlNSRjhCaUZUMElWdlNBMy1wMVV1bUlQclNWZXJrdTBYc3VodTZBdVhDejFGTU90QkdoNTk4d0NiLXV6cjJwYzhBRHh5NEgxaWFQWGRzN3doYjFXZnQwLWYwODlWV21CMVo5QWZKWGgyQlFNSkoxMDdRWkdUUUhfRzZ3V05uWTZQWkhBZUp5T2hzWTN1Y1RkS0JWanBwNlJqYUtwOUF5aWpxdw?oc=5",
+      "fuente": "La Voz del Interior",
+      "categoria": "Agricultura",
+      "bajada": "Burro Grande 44: el robot agrícola autónomo que trabaja en el campo y fue elegido entre los mejores inventos de 2026&nbsp;&nbsp;",
+      "fecha": "2026-12-21T17:26:17.000Z",
+      "imagen": "https://www.lavoz.com.ar/2026/12/21/lrDGAXfOOC_1300x867.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Federal A: así quedó el mapa de equipos tras el ascenso de Huracán y otros tres elencos",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWE1CS183Mnl4ZWFQRTc1dHZGLUtZaFN6OElsbklVYkcwLTNveEdFaVh4QXlKcVhvMUd2VWVzclRUeDdOTm44RWd6YktXdnlvN1dhXzVRMzI1OEJLaUlxRWh1Z3BJWEhJWlU4RHV6eHh4alRjRFZUMTMzLTV6TW5EU25TOXpuaVhiR1EzNlBOcUVmSzFJdFpaS3lMU2xEbTdZa2MwdjVxeFJTNExCcjF4dk42TWVib2lQT3kwLW9WMHBheXFucm9NeGhud3hlY00?oc=5",
+      "fuente": "La Nueva Provincia",
+      "categoria": "Agricultura",
+      "bajada": "Federal A: así quedó el mapa de equipos tras el ascenso de Huracán y otros tres elencos&nbsp;&nbsp;",
+      "fecha": "2026-12-21T16:45:56.000Z",
+      "imagen": "https://pxcdn.lanueva.com/122026/1797871076563.jpg?&cw=600&ch=365",
       "intentosImagen": 1
     }
   ],
   "historial": [
     {
-      "titulo": "Clima en Córdoba: cómo seguirá el tiempo este domingo 20 de diciembre",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHZiN0lNV0p3TVhfaV9OZEdxNVJ4R2NVd0Vtci1FZjFOc3ZRaGZjbk1vNnN1b19UN1NqcmY0bGtCU2Y2dFEteE9QU1RVdUpBS2FuMGMtSlZTTVFROWtORi1EU2t4enl4dFNIb2tHU1kwQkJ1QmdWYnpKWXZ3Wm03YlNUV0EzRTE5TnVXVmEyYlFibE5PeWZfek5oV25rTm5WZW8wQ0xZYUU1QmxFQjNPazlUSdIBuAFBVV95cUxOLVI5OWZkTU5YT1BObUhjbXZxcnRVMDk2UmI4MWNaRmNVVDlsX0prLWNpWGNuaE5QUWgxMjNpazA0T0s1c191eFNXY2NQYWtPTzNhUFNqemc5dXZ2ZnpLS2RmbXpCb2N1elZXVlJMdzQ0bGJYbW4zbmpleU00NkNhZHVVZWdyT3lybTBoem9yQWZYakxqQy1UR005ZW1jRjJEcF9FOTNWV0hJNlVycllQNEJsQ2VudUpI?oc=5",
+      "titulo": "Se completaron los cupos para el Torneo Federal \"A\" 2027",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTm5ZQS1jMmJCYkhSYk9ZVFo5SVhjWWNuc0pGRnFDNlY5V0lRRDZNOUp6TzZkaGFod2hZOWlDb3VKVWwzanRIUG5INWZLMko4amxMVWN3NU9SRDJUanBYVnZnN3VfU2FSTEVDMUpXQzhIWUJsbVJxcUJIZEdHY2VuUURvZ2tkOWMzdW05MlduU0o?oc=5",
+      "fuente": "DataChaco",
+      "categoria": "Agricultura",
+      "bajada": "Se completaron los cupos para el Torneo Federal \"A\" 2027&nbsp;&nbsp;",
+      "fecha": "2026-12-21T20:00:42.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Trenes de cargas: sin las agroexportadoras, cuatro empresas competirán por la concesión a 50 años",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGNZNXM2eENqMXJiRzBQYk1YTUxGNDQ3bUlzYmZBVDJzOTN6emhwZmswQTR3Wm1rQXNXeU0zUTFMNFJsZEg3OGhndG92ZHIwQjAybDI1NGR1Y2p3d0RWQWc1VEFMeUlTNnRYTmdOZzJ2dXBTbzFoNzJCTjJsTWFxLWxHN2Z6Q2Jnd2F0MWVWd1Z4TzR6cm9LMFBxV0dXRkZtb3FjT0lPaHFxMVNyQ3V6bFRuZXpVeGFfc25KRHNSSXJReVU?oc=5",
+      "fuente": "Infocampo",
+      "categoria": "Agricultura",
+      "bajada": "Trenes de cargas: sin las agroexportadoras, cuatro empresas competirán por la concesión a 50 años&nbsp;&nbsp;",
+      "fecha": "2026-12-21T19:31:22.000Z",
+      "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2021/09/trenes-cargas-argentinos.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "El Niño se queda: anticipan un verano con tormentas intensas y lluvias",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXdBWlhhTVlLRFNSSzhWalAwRDNoOW4tTWNJQko2d05Icmx1R0Jfd3dYT0VEMG13Y0lYSC03SjdaTHk3R0JXOF9EM2pmMXUwbXl0NzA4WHlOVjVxZ05LdWQ2cDBNUy1YNmtrNmtMalhIamdWZ2JSOWNVTnkwTUVoZlZYRXd0R1J5UHVUV0ZodloxNjN5ZmhyVE8zZ3JJRWJHLXNwTmNESUoxNEFGQlE?oc=5",
+      "fuente": "Lv16.com.ar",
+      "categoria": "Clima",
+      "bajada": "El Niño se queda: anticipan un verano con tormentas intensas y lluvias&nbsp;&nbsp;",
+      "fecha": "2026-12-21T18:31:00.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Burro Grande 44: el robot agrícola autónomo que trabaja en el campo y fue elegido entre los mejores inventos de 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ1FrWGplUjlHU3R2VG9aVXBtUmpTamdlNk1uMGYtSS1ZbVB1U1BMTG5uTnhrVVg0SlNSRjhCaUZUMElWdlNBMy1wMVV1bUlQclNWZXJrdTBYc3VodTZBdVhDejFGTU90QkdoNTk4d0NiLXV6cjJwYzhBRHh5NEgxaWFQWGRzN3doYjFXZnQwLWYwODlWV21CMVo5QWZKWGgyQlFNSkoxMDdRWkdUUUhfRzZ3V05uWTZQWkhBZUp5T2hzWTN1Y1RkS0JWanBwNlJqYUtwOUF5aWpxdw?oc=5",
+      "fuente": "La Voz del Interior",
+      "categoria": "Agricultura",
+      "bajada": "Burro Grande 44: el robot agrícola autónomo que trabaja en el campo y fue elegido entre los mejores inventos de 2026&nbsp;&nbsp;",
+      "fecha": "2026-12-21T17:26:17.000Z",
+      "imagen": "https://www.lavoz.com.ar/2026/12/21/lrDGAXfOOC_1300x867.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Federal A: así quedó el mapa de equipos tras el ascenso de Huracán y otros tres elencos",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWE1CS183Mnl4ZWFQRTc1dHZGLUtZaFN6OElsbklVYkcwLTNveEdFaVh4QXlKcVhvMUd2VWVzclRUeDdOTm44RWd6YktXdnlvN1dhXzVRMzI1OEJLaUlxRWh1Z3BJWEhJWlU4RHV6eHh4alRjRFZUMTMzLTV6TW5EU25TOXpuaVhiR1EzNlBOcUVmSzFJdFpaS3lMU2xEbTdZa2MwdjVxeFJTNExCcjF4dk42TWVib2lQT3kwLW9WMHBheXFucm9NeGhud3hlY00?oc=5",
+      "fuente": "La Nueva Provincia",
+      "categoria": "Agricultura",
+      "bajada": "Federal A: así quedó el mapa de equipos tras el ascenso de Huracán y otros tres elencos&nbsp;&nbsp;",
+      "fecha": "2026-12-21T16:45:56.000Z",
+      "imagen": "https://pxcdn.lanueva.com/122026/1797871076563.jpg?&cw=600&ch=365",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Córdoba amplía el seguro agrícola y cubrirá 960.000 hectáreas",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHBPb0MwUDdMU3E4QzhiSXdTRmJxTC1xUmNyT2JweHFFNG44ZzMwV3o1Qk4zbHI0a0FmbnV2MVVjMTV2amZZWm14OTlyaERzUTM4elF6YzJZQkxhTTZKWGNHazlKX3pqTXhtejRqVzdqMnJZVFBiVmxRWnFQZUJsQU5ab0dnRENoS0FibFphcE1SeTFyOHdUblZsOU8?oc=5",
+      "fuente": "Primicias Rurales",
+      "categoria": "Agricultura",
+      "bajada": "Córdoba amplía el seguro agrícola y cubrirá 960.000 hectáreas&nbsp;&nbsp;",
+      "fecha": "2026-12-21T16:04:52.000Z",
+      "imagen": "https://www.ruralprimicias.com.ar/wp-content/uploads/2026/09/soja-surcos-manos.png",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "En 15 días, el maíz de región Núcleo recibió 80 mm y llega a floración en excelentes condiciones",
+      "link": "https://www.noticiasagropecuarias.com/2026/12/21/zona-nucleo-en-en-15-dias-el-maiz-recibio-80-mm-y-llega-a-floracion-con-excelentes-a-muy-buenas-condiciones/",
+      "fuente": "Noticias AgroPecuarias",
+      "categoria": "Agricultura",
+      "bajada": "La BCR afirmó que la mejora se dio justo antes de que empiecen las complicaciones. Informe de soja y trigo. (NAP) El 90% de los maíces de la región agrícola&#46",
+      "fecha": "2026-12-21T15:51:18.000Z",
+      "imagen": "https://www.noticiasagropecuarias.com/wp-content/uploads/2026/11/maiz-en-nacimiento.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "El valor de la leche cruda en noviembre promedió $ 559,41 (3% mejor que el mes anterior)",
+      "link": "https://www.noticiasagropecuarias.com/2026/12/21/el-valor-de-la-leche-cruda-en-noviembre-promedio-55941-3-mejor-que-el-mes-anterior/",
+      "fuente": "Noticias AgroPecuarias",
+      "categoria": "Ganadería",
+      "bajada": "El promedio de producción fue de 4.402 litros diarios por tambo. La cuenca salteña recibió el precio mas alto, y Mar y Sierras fue la más productiva. (NAP) La p",
+      "fecha": "2026-12-21T15:36:17.000Z",
+      "imagen": "https://www.noticiasagropecuarias.com/wp-content/uploads/2026/12/cuencas-lecheras-26.png",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Clima en Córdoba: cómo seguirá el tiempo este lunes 21 de diciembre",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUhRdlRXUnREMEF6cjZieXdsWkdwUW13QzdZd1NFU0tmVnlWU0tWdjJ1bW9QeDUwdU1CMjBDeC05UjlaeG5qZXNLYnhkeGJnZUtRZ182azhwZU84ZXQ0MjBWZWtNMmJXakdrS3h5Mkl0NU5NdHdLOFlUdjZvNzdOdzFUNlkwZ3d6dHNWdGFFRTg2bFV3UDRoYmE1ZnZGT2FlWUpoRllMeXVZRGZwbkMtNdIBtgFBVV95cUxObGJTRmoxOWYxZGJtSHA3a05TNmp2czhCSWhQN3BTUF96TVpTUXE1ejY0eVpzR2h2UXpwekJGYjhDQnRVUzJ0czQ0LWJ4d1QwRG9aajF0eXZUa1E5eU8tOWNCanNCQUwxX25fa2szWjZVTnIydDFmdVRxRXhHeHp0X3RENlBROE1hbW16Rk8wTHdZZG9nX0hsemt4Vm42bjRNWjJIdWpXMktaOTNLVFV6OGhfenhJdw?oc=5",
       "fuente": "Cadena 3 Argentina",
       "categoria": "Clima",
-      "bajada": "Clima en Córdoba: cómo seguirá el tiempo este domingo 20 de diciembre&nbsp;&nbsp;",
-      "fecha": "2026-12-20T15:07:02.000Z",
-      "imagen": "https://images-tools.cadena3.com/tools/r/a236edae-dd71-4947-aba9-7113071bdcb4.jpg?width=1200&height=800",
+      "bajada": "Clima en Córdoba: cómo seguirá el tiempo este lunes 21 de diciembre&nbsp;&nbsp;",
+      "fecha": "2026-12-21T15:07:34.000Z",
+      "imagen": "https://images-tools.cadena3.com/tools/r/1f5f37a1-7bd3-44da-8d17-2f319a1dcbe9.jpg?width=1200&height=800",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Siete fiscales y un sistema 911: las medidas de Santa Fe contra el delito rural",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTR2OXd0dVZVQ3dlb0I5eE1aNWo1UFBOUzB0SXJvYWxJV2V4a2RhcHk2eWVzc0hhZWd4UU9jZ0ZDX1VVTHVBUHBtbzBzTUxJUmpFN2s0d2ZjVmZWVEVPeHc3UVh2U0RWVE10aUJFRTh6dFhQSzBnZjFCeDU0UVNKTUVRNEtobWswbkdmdVpBel9WeE5CTUg2a1hqZFhTVGs?oc=5",
+      "fuente": "Agrofy News",
+      "categoria": "Mercados & Cotizaciones",
+      "bajada": "Siete fiscales y un sistema 911: las medidas de Santa Fe contra el delito rural&nbsp;&nbsp;",
+      "fecha": "2026-12-21T15:00:00.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Fue a ver al toro que había comprado y lo encontraron muerto en un campo de Tanti",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT1pTakxFRDh5dHZaQmpXdGpXSkJER1Q0cEV2UmJoZXdqVHpIdzhONWVtZGZFd2pfRUNEbWFTVDVfaTZBSnNfaWVCVnFLNnk3TngwbWRUTndGZUdSZ0ttVFhxbDhoQzJuQTJqblpLVGc0clB3UG11TEJIOVJ6NjBoU1JIQTRIbmx0MjVjX0c4MUVqUUw0Qk5ZMTVVdlZlRUt1YXZiX2Fvb3RtaVdNcEVYVXlWS0pKOVZKYmVwbU1PVVFBUG5CMXfSAcsBQVVfeXFMUDlRVlR2dWhzUDdpdnNzaG1FUFA5ZHBFUDE4SlVQZkVGY0dSLXZ1aWE5ckZLWkxHMlUxcUxocjJUMDd2SHh0TzgyUkQ2bXNpcU1zQlRaZ0JWM1h4bzZiYnduMjdSUUJrWVBiWGdkb3pnUzFfbnNaVlRTLTNUVEhXbUlVX2FiRmIwUTFaOUhkM1d6TDJ0NGtaYkFDRkxremRLaTBoa1JFcTVJamFfblFDS1Y0Y2pMQ3dpNUc4WXY1M0EtNzRSQ18yaUNlQW8?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "categoria": "Clima",
+      "bajada": "Fue a ver al toro que había comprado y lo encontraron muerto en un campo de Tanti&nbsp;&nbsp;",
+      "fecha": "2026-12-21T14:53:38.000Z",
+      "imagen": "https://images-tools.cadena3.com/tools/r/eaea9536-e435-411d-af09-72ffdf659ae6.jpg?width=1200&height=674",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Financiamiento. Una manisera cordobesa emitirá deuda con su propia garantía: busca hasta U$S 7 millones",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSm5pd2V0Um9pbHVxNXRaUnNnblpwbF8wMW9FVmdVRzdsWS1mcEVMZ0hjV1IxdHRlQ251VV9mOHRnemNZcE9XWHJ2WWR4eVRnb3R2N19uQnhFT25RTlg5U1BQOTJQLVZ2TE5WYmplQy1XNUgyU1JaazBTekV3dlZuVTZWVnhUMWpjVDNqTTYyMm1HdVZ4RDRDNkRCalFfakU3OEFPM0tpSnE3WWtOVUNHcE5ER0wtclhzeTMyNw?oc=5",
+      "fuente": "La Voz del Interior",
+      "categoria": "Agricultura",
+      "bajada": "Financiamiento. Una manisera cordobesa emitirá deuda con su propia garantía: busca hasta U$S 7 millones&nbsp;&nbsp;",
+      "fecha": "2026-12-21T14:47:35.000Z",
+      "imagen": "https://www.lavoz.com.ar/2026/12/21/sdYm1WJF99_1300x867.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 21 diciembre 2026",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmZkZnFPUVVGN2lpaGw2dUFvdUR4eEJLc0Zkb0UtOFAtWFNpTmM0VUVuRi0xa2FtTHE3aUVORUdRWmFrV3c5c0U4V1JWOVNIZUoyRlN5ZXpmc1lwWVpfQUEwbC1RZUNpUzdEZFpoS0pNb0tsVklPUkNJQkZOeHdXNmxTblJxSVlENkdCNmRFZFJCeHc?oc=5",
+      "fuente": "Infocampo",
+      "categoria": "Mercados & Cotizaciones",
+      "bajada": "Dólar blue: a cuánto cotizan hoy en Córdoba 21 diciembre 2026&nbsp;&nbsp;",
+      "fecha": "2026-12-21T13:10:10.000Z",
+      "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2025/04/dolarmep.jpg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Maleza resistente a herbicidas enciende las alarmas: el primer caso mundial apareció en Buenos Aires",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWFNRFRMaEVuZmRiSDZ1ZUxWVlV5VldfQ1lqMU1hQmZ6ZHZVUU0tbmxtc3lTY3c1VDE0dVE1cElzSFF0THh1RGFUWEtlS0dONTc4aU42Zko1SDFVU21FUVhhRlFBRFJ0V2QwaHByNlMxM0Z5Z19LLWlGSUYyTXBxemk1d3JwRWg0Z0FNWXJtUTFKQVJRVkJnQnFwdnJPZGNPUTU3cWZ4ZndrUHN3Q0NKLXB4MkQzQUxaRy11OXJXN0F2cFRaaGlVQ18zV3V0WXpt?oc=5",
+      "fuente": "La Voz del Interior",
+      "categoria": "Agricultura",
+      "bajada": "Maleza resistente a herbicidas enciende las alarmas: el primer caso mundial apareció en Buenos Aires&nbsp;&nbsp;",
+      "fecha": "2026-12-21T13:05:13.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Alerta naranja por tormentas en Córdoba: Canals y la región bajo advertencia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSTl5aXB1OEE1S2ltcVA2ejF3NThWaERwZk9XMXdNRGhoYTFPcVE5UWExcTNuMk9YeGpDbVV4U3BiRkdZUnZnZE5zUEpfWW1kYldFemh1c2xBUzVhRWFKY3VfbVVMZHZBeVlPVEJmOFpFSTRtRnJfNE5ranFmamFIMEh6bG1qNzZsbTlHYlRHWWg?oc=5",
+      "fuente": "eccos multimedios",
+      "categoria": "Clima",
+      "bajada": "Alerta naranja por tormentas en Córdoba: Canals y la región bajo advertencia&nbsp;&nbsp;",
+      "fecha": "2026-12-21T12:12:54.000Z",
+      "imagen": "https://infoeccos.com/wp-content/uploads/2026/12/mapa-alerta-naranja-cordoba-21-diciembre-2026-e1797855320642.webp",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Precios de la hacienda en Córdoba. Cuánto se pagó en el último remate del año de Ganados",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR2htRkRBR0toWDJxSlZaM241NWIwVzAtcXZrREFLTnJ6V0Z5eG5EbGw4Vjg3d2trSkpFZEJTcm9kN2N5dmJxa3dnbDBwNlFpQlNQVUZ0ZVM2VVo4WFFiODNZcC1lVFJFM0tGTXJyanY2cjZNVWZoZ1BpUnd0VENsb1RZdzRoblRfd0JkSmREN1NtT2JZd2NWMEZkODFUYTlJVlppcXhBdU14dWRaSjVrWm9WWjYtUnZXUlBaNFJR?oc=5",
+      "fuente": "Agroverdad",
+      "categoria": "Mercados & Cotizaciones",
+      "bajada": "Precios de la hacienda en Córdoba. Cuánto se pagó en el último remate del año de Ganados&nbsp;&nbsp;",
+      "fecha": "2026-12-21T12:11:00.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Seguro multirriesgo agrícola: una provincia amplió la cobertura y abrió la preinscripción para 960.000 hectáreas",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV21GbHdBM3J5dm9zd1FCd1ZJUE9wak9iRGV2ZDNnRXBNQTBnUWFDSXZkSmxYZVQzUXRHU0dEdWdrZ1RYMWd0LWdOQXBlLVNGSEp0elFES1ZVek8zdEFEblBHMUVMaExyUmhoZThPNEViV2tQOTQ0Z0NGbzV0djJ1dHlrcFVPSW01aTMxNzRvUUtkUnJTbTRndXlhRjFyX01PYWJsM3luM1prM3R1UDdJUjVOcGhrc2tBaGF6c2tFMGVic09PR3ZuTTFRSHNzb2tIMG1aRkdIT1J6cjQ4a0pj0gHzAUFVX3lxTE1DQVVleFVUMmVGNXhqR2dSYlRmTnVNSjZwQ1F0cEVjZVRtbmhfLVROLWpYSFFiY3ZaQVl3WWJSLXY2UDZyNkVzYkk3SG5rMTFFSVNBTGg2LV8tWlgxQ0xpLTdsUFFSRWE3clJWbEl6ajFIS0kzTGZFSUFIdTRfZVY5YXlZTTNBS0pBN3VpZEUxcW8tdXExTUdJZUdHU2lvbjYteXVHYkY4Mm1BQ0hCMXhkeHhGZ2hvNFhITWljQlBkS0NoMVhtZGpDLWtkSURHa2Z2OXVpaGhZSUhQRVpQZjQzaVRqX2VpbjVYTnAyTTA4bnJFUQ?oc=5",
+      "fuente": "TN",
+      "categoria": "Agricultura",
+      "bajada": "Seguro multirriesgo agrícola: una provincia amplió la cobertura y abrió la preinscripción para 960.000 hectáreas&nbsp;&nbsp;",
+      "fecha": "2026-12-21T10:26:54.000Z",
+      "imagen": "https://tn.com.ar/resizer/v2/la-provincia-de-cordoba-proyecta-cubrir-960000-hectareas-de-soja-y-maiz-en-la-campana-20262027-foto-gobierno-de-la-provincia-de-cordoba-SXWSWMIPARGP3HQLTOBYXSW3MA.jpg?auth=3dae5f8a0fe098acc58aa0b7660abe004e06adc1884c6ffa825356b4d11f5284&width=1023",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Agrometal plantea una sembradora de múltiples soluciones con la APX Seed Pro",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGtueDF2WmtNVTBYeTVSeDVOSEZNODhEQ3ozQ0Q3N3Z0Uk4tV0pBaEJ1WGkxMjFVcE9GY0xqd2RIbm4zMlNPc2poTXNXc2FaTHVLWXltSFNDaVlpRnZnVFlsd1dJUXNDLTJxSjRjcWpCWnRINjlQN3JJaUJnN0tMWC1JandIVUU4RG9WRUJpMXN2dXRaVkpvZUh0WUUwWmFUTngwQzJn?oc=5",
+      "fuente": "Maquinac",
+      "categoria": "Maquinaria",
+      "bajada": "Agrometal plantea una sembradora de múltiples soluciones con la APX Seed Pro&nbsp;&nbsp;",
+      "fecha": "2026-12-21T10:20:58.000Z",
+      "imagen": "https://maquinac.com/wp-content/uploads/2024/03/Sembradora-Agrometal-APX-Seed-Pro-2.jpeg",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Soja. Cambios en la comercialización: la mercadería certificada ya opera con diferenciales",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTG1DcDJtR0hZYk9WMEszY1FlNWZYZHlrN2pOclllZ1Zua3FtME1WZU9lTzJmZ1RTWEdlbll0dFNoZXE5OFZZR0JrWG9kcW9PQ3JGNm9FNUF6NnVPbTdPTVZJdXRkUWw2SEhYcnVLeS16OEQyZHBvaUpUdk5URVYwVFRyU3pycWs5bHAxS29KZ3UzVGtWNTFqWFloWVlPQUNvUnRHcUY5dFRfMWlXal9tTF8yNlAyWTgzNjVKN3BJVQ?oc=5",
+      "fuente": "Agroverdad",
+      "categoria": "Agricultura",
+      "bajada": "Soja. Cambios en la comercialización: la mercadería certificada ya opera con diferenciales&nbsp;&nbsp;",
+      "fecha": "2026-12-21T03:48:00.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Vaca Muerta cambia el mapa económico argentino y Córdoba apuesta a los biocombustibles para competir con Neuquén",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVmtFLUdBR3BDTTlaQjA2RmotT0dBVFB2cGg0Vk8zZVN0V0RiT2FFY3BUYW1PVjZzUThMS2lyLTNLNEpDMmM1V1hBem1EenVrMFZ6NndtODk5ZnFodzJWMDYxWFdNUWhWUWkxOXM5dTE2b1k1TnVjZGdKWlhwa3dSWElESzNRd1VPNHB0eXFPZlpGejMxUVhja3BBRXcxU2FsbkhJaVd4ZEloWnl1UXlLU0pja1NkbFRmTTVvZ1lIakNld1hTQ3J0TjVsX2VwQno2cHFPZmFraUN6eTdzTUpnQ25heWM3RDA5aXfSAewBQVVfeXFMTlVkREhvdk4xeDlpVkZqZ3hsOGthYmxycGRzdjhsVWpJZDFhSGZuVzZVQl9JOEhhSDNsS0JSeDFOUnVmV25jZm93ZTN0d0V4YTdRYXE2aDY5ZnBIZkRPekk3S2tpZUY5ZUM0TkZYZ1lCYVlGSXFUTWlSaHg5WHBqYUtpRmR6U29XVks3X2s2NHJGM1ZWSkM1OWpWazA1WjV5RnFjSHFFQVhzLXU1LVFTTjhZWm4zSURMSGhUXzFtRUIyVS1TMVdObGNEYmIwWGRaeTZud3BXcE5Qa2dtR0lSMVNzOTUwS3paMnBfZVo?oc=5",
+      "fuente": "InfoEnergía",
+      "categoria": "Agricultura",
+      "bajada": "Vaca Muerta cambia el mapa económico argentino y Córdoba apuesta a los biocombustibles para competir con Neuquén&nbsp;&nbsp;",
+      "fecha": "2026-12-21T03:03:20.000Z",
+      "imagen": "https://infoenergia.info/images/resize/800318-1200x675.webp",
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "¿Mesa adentro en Navidad?: cómo estará el clima esta semana en Córdoba",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0xoZkFsbTJYWUpHVy12UDN3VUh5TFRPUlpPZGV4ZWM2eGt2dUJWZTBOdWpuc1k2V045RVU2UXlyUHg2RkRGbjFFLXBPNzYyajZyOVBORUhuV3IwXzNMeFN0dExGcXQzbTdNeFBKY2c5WFJFeURTcGZVUUU0d1BZWUpmbVMzRjJUNEhqYklvZ3Q0ZVlGblBNM1QwWkd0QUczOFVjLXNsYTl0ZjJ6bmNpMEtR0gG3AUFVX3lxTE9UVnNpR3RtVnh1UVVMZ0VRUWxYNUJlbWxjaUNFTEg1OWtUc3NxbmNGWWktLTRxNGZPY1pLRlQyaU4tdjhCcWdxVUFTbkJCYThIWEtreUU4dVdiN0FtY1g4Vmd0dTJWN01PVC1mdkNWS1ViMXo4SDJnVGdCbVlLXzhUWjd4ZHVKZldzbXlCekZmZFk3bGNIcUhXTEtfT1kyN1dLV2MtMVBrS040NzM0Q0ItejFYMWRIOA?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "categoria": "Clima",
+      "bajada": "¿Mesa adentro en Navidad?: cómo estará el clima esta semana en Córdoba&nbsp;&nbsp;",
+      "fecha": "2026-12-21T02:15:20.000Z",
+      "imagen": null,
+      "intentosImagen": 1
+    },
+    {
+      "titulo": "Clima en Córdoba: tormentas para Nochebuena y Navidad | 20 de diciembre de 2026",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0VZMlJuMzFLLS1xckpBSkc0UUFMU2Z5amN0Z0YyZER1bVRfd084eW5LbS1DbVFxUkZFZHA2UmhqY2xqcGJLOE5TTGhlRHprOTlYY0UwMEFWM1pSVko3dmhIRG5aSDk1VThMeW16eVo1NF9pUWNfbWtmSlF4OVNkQWZPNExpV09rYXMycmZ0UDBLOXQ4RkRPZWRBQkk5Q1dOU0l6bkxNaWc0ZzhWZjFVY2V4SDJtQmJ40gG-AUFVX3lxTE5fenU4TDFWM1c4NV8zMWxrQ1hGLV9wUFNnN0RubTRHWlB5V0NBTERHVEFfSnNMSVhsaDdkU1ZEVDJSSjZSa18wYUFnWGhtNktaOXotVURDYzVHRVVnV2tGSTlmUUdhYTFfZGRFSEhzdXVoQnBZYVQzSHk5NWNkeERxSTNGUXkxczh0Qk8zazRibmV2TG5DcEdSYVZZYzh4Y3duZnNlQ2MxRGtmTUFIT0ItaURjczlKcjRnSDkzSXc?oc=5",
+      "fuente": "Hoy Día Córdoba",
+      "categoria": "Clima",
+      "bajada": "Clima en Córdoba: tormentas para Nochebuena y Navidad | 20 de diciembre de 2026&nbsp;&nbsp;",
+      "fecha": "2026-12-20T17:15:00.000Z",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-08.31.20-optimized.jpeg",
       "intentosImagen": 1
     },
     {
@@ -54,23 +264,13 @@
       "intentosImagen": 1
     },
     {
-      "titulo": "Carne en baja, biocombustibles y el bono aceitero, en el ránking semanal del agro",
+      "titulo": "Carne en baja, biocombustibles y el bono aceitero, en el ranking semanal del agro",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUU0ZDJHYmNycVdCTE5pU25mLXgzMGdZd1EzOFhqMlNiT0VIeUFCM1lhdTE1S3V1TEZmRzB4b2NtbEJqRTYxNUhFeWFLazM4X21ySDV1Q2xxRnZmdmVKNnhMRHc3VTVrYXpZRHdrdGRwcjJrWGUxVElIekNwbEdlMkFBN2QtTi1kbFVlak03bG5Ic1J6R0hUa3BkVUV3WXJicGM3WHlNYkx2bVFBUTYyYVpZaGVyUmw4bkpxNWRZUQ?oc=5",
       "fuente": "NewsDigitales",
       "categoria": "Agricultura",
-      "bajada": "Carne en baja, biocombustibles y el bono aceitero, en el ránking semanal del agro&nbsp;&nbsp;",
+      "bajada": "Carne en baja, biocombustibles y el bono aceitero, en el ranking semanal del agro&nbsp;&nbsp;",
       "fecha": "2026-12-20T13:17:00.000Z",
       "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Dólar blue: a cuánto cotizan hoy en Córdoba 20 diciembre 2026",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLW5ySWNwbkc1YmZnajFpeWxkRmVTYTd4VktUN0loN1FORlc0Sm5ZQ3FYY0dmTXVWbzRYZnZvd2dpa0YzWHoyT0I4MzVUemg2VnR4NEFFeW1MRU9Db3J5cTl6YjRqdGFLdjFyYnBLOHNYZ1RrYXBQNHZoOExYMVlpaEFldjNleTR1b2FVenhvbDlUTzA?oc=5",
-      "fuente": "Infocampo",
-      "categoria": "Mercados & Cotizaciones",
-      "bajada": "Dólar blue: a cuánto cotizan hoy en Córdoba 20 diciembre 2026&nbsp;&nbsp;",
-      "fecha": "2026-12-20T13:10:06.000Z",
-      "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2025/04/dolarmep.jpg",
       "intentosImagen": 1
     },
     {
@@ -90,7 +290,7 @@
       "categoria": "Clima",
       "bajada": "El Niño en enero: prevén lluvias superiores al promedio en cinco provincias agrícolas&nbsp;&nbsp;",
       "fecha": "2026-12-20T11:46:36.000Z",
-      "imagen": "https://www.agrolatam.com/files/image/85/85879/6b27bc2b93045_600_315!.jpg?s=9f29ee02f379e02613656cfb8d0ac63d&d=1797735600",
+      "imagen": null,
       "intentosImagen": 1
     },
     {
@@ -114,6 +314,15 @@
       "intentosImagen": 1
     },
     {
+      "titulo": "El Estado se queda con seis de cada diez pesos de la renta del campo",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc0ZZZmF1dlAzQVpJN0NOb1g0akVMNVpLQ1U2dkpLcjlSemw1b2JjN2FXREtHSm5KLXBCbjBjS0lmSXloRUdPMlRyVmhkeE5jVEg0V1JQZzdjbnAzMy1rVlNEdXM3cGlUWXFEd2xZWWxOLU1Rb1NKODFqRmN5cmpTMmZBaGNSeTFsMkNWOG9Ka3J2NmRhVnBLclZYTWk5bFZfTmVRcTJyRC1Wd1RMY2VfYUl3YzJxZ3ljQm5fY181MC1CcGJJSzFPU3FFQm4zRzNaZTZhX2JR?oc=5",
+      "fuente": "Diario El Día de La Plata",
+      "categoria": "Mercados & Cotizaciones",
+      "bajada": "El Estado se queda con seis de cada diez pesos de la renta del campo&nbsp;&nbsp;",
+      "fecha": "2026-12-20T05:09:00.000Z",
+      "imagen": null
+    },
+    {
       "titulo": "El nuevo peso del interior: ¿alcanzará el impulso del agro y la minería para definir las elecciones?",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVh2dWtUekdFWE1hRmZkWEMzdXBHcHhEWWhWRE1PQ21VblBkblJUeHBITDBYYWxFWTI1dnVwLWw2bWRKRWpDdkpCREFXSHFNUXRBRUdWRGFqeXlTdnFtWEs4RlpRZHl6emhWQkdVWi1ESGR5Z0x5QTRyU3l5Rkt6eDFnbW1ncGdtRUlvNnB1bXE2YjZsMmstOVFfNEd4elo1akM5WlZQM015R1U2MU9kMk40VEEtd0RYWGZGb0FR?oc=5",
       "fuente": "La Voz del Interior",
@@ -121,216 +330,6 @@
       "bajada": "El nuevo peso del interior: ¿alcanzará el impulso del agro y la minería para definir las elecciones?&nbsp;&nbsp;",
       "fecha": "2026-12-20T03:02:03.000Z",
       "imagen": "https://www.lavoz.com.ar/2026/12/18/8Lu2PJyzPt_1300x867.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "River llegó a las 74 estrellas oficiales: cómo quedó su vitrina tras ganar el Trofeo de Campeones 2026",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUtuWXh4ek1TQTdTbU1mOUxCU0lQbi03WllWUTNyaGo0ZG5ITHhFQlZhVTRYY0JUQVcwMFc0Q3h1SUpmUHdfWHlEQlB2SWp1MThRNVgzdlZRN2tWNFV2QlpDU2t2ekd3ZXctd1ZRbldiakFSbHp1LTRsUzBVTFFMdWdzcjk0bTFjZVd2OE5ERURBOXhwZ1R5NGg1N0QtLVFLS3RZRXRlOXFKdFVEWHdZVUQ3dWRlZzh3OXdRNmxKVm5sdDM4RE9Hd1lBNGp1bk9xd05Ock5uU2RUUzJkOV9B0gHkAUFVX3lxTE5saWxINFJ1VEZVSXZvYWhncVdlbmtuOTQ1cHVBdU9Kb0FCRGZ3cEFoS2REd3Z3bGYzZ0syRmhZT3UzYjVYMzA3M1NJOExXVlR6ekxzaU9BX2pCTlR2QTFGSHpoVHZEN05Lc2E1a2tGcHN6ZUtlUncwRzBwUklyU1pScFNwWXFMZ3ZYNmsyNEk4ampFTVFpZzVfUlQyeFRKaG9uUlRPanBfMi1MQzgtWHYyblloY2NjbXBnR2lya3JDaGFIaDcxd3FPMW1vY002T2lQQ1o0TkRoZDNiQmtvbnh1VDJlbA?oc=5",
-      "fuente": "Perfil",
-      "categoria": "Agricultura",
-      "bajada": "River llegó a las 74 estrellas oficiales: cómo quedó su vitrina tras ganar el Trofeo de Campeones 2026&nbsp;&nbsp;",
-      "fecha": "2026-12-20T00:31:37.000Z",
-      "imagen": "https://fotos.perfil.com/2026/12/13/trim/1140/641/river-campeon-del-torneo-clausura-2375493.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Maíz: cómo reducir hasta un 14,5% los costos por hectárea",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTU1ZqUEF5NXNiZEtUdGFyM3lueGJhOWJ4MUJ6MFZwN1NOZ0kwak0xRWxMekpxeEQyb3l1VTVGUF9yZG9sY0FqQVRZV1lobndlZlF3cjA4NXBlWG1VYWJuenUyWG0zbVJsbFJuaGVVNA?oc=5",
-      "fuente": "Ruralnet",
-      "categoria": "Agricultura",
-      "bajada": "Maíz: cómo reducir hasta un 14,5% los costos por hectárea&nbsp;&nbsp;",
-      "fecha": "2026-12-19T20:30:21.000Z",
-      "imagen": "https://ruralnet.com.ar/wp-content/uploads/2026/12/flete-maiz-camion-ferrocarril.webp",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "El trigo 2026/27 recupera proteína",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlV6SkxPako3RERlTXRGcUFldmExcHJHWU9oSmNIS3V0VTJUN20wNlRzVlpzejFWSk1Mak1JOHpSeFZLYTJJRnExdXpRTTlyclYxR0R2WFprdGUtdElTTzhzc3FBTFFkRU04b2dRU2pPd29kMmdTZnlteS1jMlBiOHlaSFpVSUhBZmtOMEhUME0xbnFuSGtIQm9B?oc=5",
-      "fuente": "Economis",
-      "categoria": "Agricultura",
-      "bajada": "El trigo 2026/27 recupera proteína&nbsp;&nbsp;",
-      "fecha": "2026-12-19T20:29:50.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Alerta del FMI por el empleo: advierten que Vaca Muerta no \"derramó\" puestos de trabajo y piden medidas urgentes",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXZIc3FwdFd6NGlVdWNicC1tZkN6dDF1R2l1U1lFVF9FclRkRDE2QUUzamhRbGZYYTEzZ2RzbWtlb2VqTDFvUzltUXJEYVE4a084R1g2TGo3bmEzTTNsYXdYR05BRlJ5UnFtSlV4Wjc2VVNWTG41ZExoQUpsUDRVOEdEdk03T0E4bjJCdHZuYmV3N00zV3RKbFRJZHRHOXVFOW5QNGZKWlFiNVdiZmN6WjU3YUJ4QTJFcVIxaWplQ3d4TFVZM2JReFRuS2RybWNZQ1JHUw?oc=5",
-      "fuente": "La Voz del Interior",
-      "categoria": "Agricultura",
-      "bajada": "Alerta del FMI por el empleo: advierten que Vaca Muerta no \"derramó\" puestos de trabajo y piden medidas urgentes&nbsp;&nbsp;",
-      "fecha": "2026-12-19T15:31:31.000Z",
-      "imagen": "https://www.lavoz.com.ar/2026/10/01/hDzBYeaeOy_1300x867.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Facundo caminaba ocho horas para llegar desde su casa en las sierras de San Juan a la escuela agrotécnica: Se graduó esta semana y ahora quiere estudiar para ingeniero zootecnista en Córdoba",
-      "link": "https://bichosdecampo.com/facundo-caminaba-ocho-horas-para-llegar-desde-su-casa-en-las-sierras-de-san-juan-a-la-escuela-agrotecnica-se-graduo-esta-semana-y-ahora-quiere-estudiar-para-ingeniero-zootecnista-en-cordoba/",
-      "fuente": "Bichos de Campo",
-      "categoria": "Agricultura",
-      "bajada": "Un amigo nos manda este mensaje: “Mirá, me estoy poniendo viejo y sentimental, pero me emociona esta historia”. Por algo somos amigos así que, con similar senti",
-      "fecha": "2026-12-19T15:24:55.000Z",
-      "imagen": "https://bichosdecampo.com/wp-content/uploads/2026/12/Facundo-Rivero-1.jpeg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Biocombustibles: el giro político que reordena al agro pampeano",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlM3YzBsazdRRm5acXlJZXpzeng1YkoxMmFtc0x0ejlOeGpyNGNmbHNkMTl4WjdzMGx4aTFjdTdvZ2R1TGRkdGRpMEJFQ1pTeTMwWk5RY29RTGVLSGFPUGQ0NDFPZVNBS19mbUg4dDFsa1lRNG9ZVGZKLWtVV2dQWnE3cEQ1TWdYSXVEc0x4T2RQVEdBSG5jUERVeURTOGJOODh1ZHVDRHhEWXJ1NnR5bTJDZHg0dUN4RWc?oc=5",
-      "fuente": "Identidad Correntina",
-      "categoria": "Agricultura",
-      "bajada": "Biocombustibles: el giro político que reordena al agro pampeano&nbsp;&nbsp;",
-      "fecha": "2026-12-19T14:54:43.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Provincia fortaleció en 2026 la investigación penal y el 911 Rural contra los delitos en el campo",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdmhpQ0lLX2h2YXAycm14dUM5dWlGZGVnODZwUTJuMnNYN0M4ZHdvNnlOcWNqYUpGMUJkc1Raa3phUTlwY0dsb0Fjd0xxSi1xTXpHeWwtS20tRlducnZYcEpRUnNqalJid2R6emJGWjhxZ0FPeEhVVUNERlhhSThtLVZ2ZWFrZ0FNd0RCcUEzQTVFV2M4a1d3YmJHZERrUGdyd3ZRZDRBWHRMcGZDOUNCNnY3QTVWSGk1ZmFPaUlvcEhyNEgxdlF0UFlkVDc3akdleWJHaWZNY9IB0gFBVV95cUxNTXEzQ2lTbmR2bXRHTnI1Z2t4c3lXLWp1NWNvMHFJSHFOdWNBNmtqX1p0N2RzZ1hiX3lNUFNJSGp0Q21sdWNET3h3SDkzSURyMXdpZXE5d2FUcG4tRnluS25wWkJvU1ppbF9YcTFGaUFtSFdSa2NZMHVwSW90R0VwQktsNDEyc1hjYjFhSFNHeEVEUkVBak5JeGd4ZGtrS21RTkZtb0JRVDdydERJaFZxa3owYnZHOFFkcmNqb0RMVG1TT0x4QXlKRDg5TlF4bTRoRkE?oc=5",
-      "fuente": "Diario La Opinión de Rafaela",
-      "categoria": "Mercados & Cotizaciones",
-      "bajada": "Provincia fortaleció en 2026 la investigación penal y el 911 Rural contra los delitos en el campo&nbsp;&nbsp;",
-      "fecha": "2026-12-19T14:53:28.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Navidad con lluvias y tormentas: se esperan entre 40 y 60 milímetros en Córdoba y no se descarta granizo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZGbWd3c0lrUTJVUjBKVHNxQjlkV1Q5VWllU05OWUJjVzZvam5hd0xsNnE4cTVEdGZJU3BpcVVRSjFPRjBuc2VwdlJZTGJXdC0tUzluV2laRGZZUVpuMXgxM2xobWJ5MjJYczk2ZndfQ0VfTmxBUTM1N1hKSVdnbXFwekJ3WU1SanBfLXFLYUZHTGVvNE1YZQ?oc=5",
-      "fuente": "Valor Agregado Agro",
-      "categoria": "Clima",
-      "bajada": "Navidad con lluvias y tormentas: se esperan entre 40 y 60 milímetros en Córdoba y no se descarta granizo&nbsp;&nbsp;",
-      "fecha": "2026-12-19T14:52:53.000Z",
-      "imagen": "https://www.valoragregadoagro.com/wp-content/uploads/2026/12/maiz-cpon-lluvia.webp",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Clima en Córdoba: tormentas para Nochebuena y Navidad | 19 de diciembre de 2026",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0VZMlJuMzFLLS1xckpBSkc0UUFMU2Z5amN0Z0YyZER1bVRfd084eW5LbS1DbVFxUkZFZHA2UmhqY2xqcGJLOE5TTGhlRHprOTlYY0UwMEFWM1pSVko3dmhIRG5aSDk1VThMeW16eVo1NF9pUWNfbWtmSlF4OVNkQWZPNExpV09rYXMycmZ0UDBLOXQ4RkRPZWRBQkk5Q1dOU0l6bkxNaWc0ZzhWZjFVY2V4SDJtQmJ40gG-AUFVX3lxTE5fenU4TDFWM1c4NV8zMWxrQ1hGLV9wUFNnN0RubTRHWlB5V0NBTERHVEFfSnNMSVhsaDdkU1ZEVDJSSjZSa18wYUFnWGhtNktaOXotVURDYzVHRVVnV2tGSTlmUUdhYTFfZGRFSEhzdXVoQnBZYVQzSHk5NWNkeERxSTNGUXkxczh0Qk8zazRibmV2TG5DcEdSYVZZYzh4Y3duZnNlQ2MxRGtmTUFIT0ItaURjczlKcjRnSDkzSXc?oc=5",
-      "fuente": "Hoy Día Córdoba",
-      "categoria": "Clima",
-      "bajada": "Clima en Córdoba: tormentas para Nochebuena y Navidad | 19 de diciembre de 2026&nbsp;&nbsp;",
-      "fecha": "2026-12-19T13:26:44.000Z",
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-08.31.20-optimized.jpeg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "¿Qué tiene que ver Brasil con que 2027 sea un año ideal para que el productor agropecuario argentino piense en renovar la camioneta?",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeEJaMVdudGlLZ2lNZ3QxNXhQLVl2Q0ozcThTZm9oNnNPS2lfOGg4YXF0TTJOU1d2eUtrdHBsc1VWQzJYVjFNcFFRcE9fWENsY2dyUV95WmZ6SGJ4NGJhTzhFMW5ubGR5QXZnTFNTSlhZMmNhLTlFSzNKNzI5ckZNTUQ4VHdVVnNhSjFiWmJ0clExLVB2RlZjZEt0M29va19RSjU5cUtRUlVtaGRyZDlFdzdDTWNrdkhfSnFVSkNHQlN0a0dteFNobC1sVlIzYUdMQ1VTOE54czhqYjNrU3ZiRXVVS0x2Z1dOSFJ1UkdR?oc=5",
-      "fuente": "Bichos de Campo",
-      "categoria": "Agricultura",
-      "bajada": "¿Qué tiene que ver Brasil con que 2027 sea un año ideal para que el productor agropecuario argentino piense en renovar la camioneta?&nbsp;&nbsp;",
-      "fecha": "2026-12-19T13:01:06.000Z",
-      "imagen": "https://bichosdecampo.com/wp-content/uploads/2026/12/lave-de-ca-ioneta.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "El trigo argentino va por su segunda mejor cosecha de la historia y dispuesto a conquistar el mundo",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3FHWktuMTFYdlRzZG5mNEJPTlAwUU1xUG1OWXJoNHFHbUhGLVZ2QlNDQmFFVG1Hb3drNUk5a3NlaU1MTjNTYUpLMm1XbDkzZTVlNjNDX2Zqc29vc1NXS0Z3YWw1amY3WTJZLVlDeE9WRFFnNkdfNnBNYm5KUnhBMlhQeldnWmI0Q04xaGROQUsyXzdXclhmQ0ZWNHZuemViRi1BM3REM3RnVXJBcGlKUjNnaHYzcHBnRldsUnpTeUI0cEEzX1RpWWR6QUxhZG0yYWg5R1JQWURSNWpCLWx1Ul9XVQ?oc=5",
-      "fuente": "Contexto Tucumán",
-      "categoria": "Agricultura",
-      "bajada": "El trigo argentino va por su segunda mejor cosecha de la historia y dispuesto a conquistar el mundo&nbsp;&nbsp;",
-      "fecha": "2026-12-19T12:08:00.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Seguro multirriesgo: tendrá más alcance",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUElvX3hHU2l1TFdhUVdSQnEzNnR5MHppMGJkMU5JZTliTTNYcmJfVTFyOUIyR0RjWlZmRWZ5UzVNaDdkMUVXSi1zNXJVUnBJU3RRN1BOWXQ1OUNkWXRTc1Zwc3hUeWxpVXR0Wm9qb1hxREVEODVjamtaV1lhVTdMdjJScjQtQ09PQllFQTVLX3BMRmUzY3lxRVdJTkNiVVZONWdsUGNkSzZBZVpZ?oc=5",
-      "fuente": "El Diario del centro del país",
-      "categoria": "Agricultura",
-      "bajada": "Seguro multirriesgo: tendrá más alcance&nbsp;&nbsp;",
-      "fecha": "2026-12-19T11:59:41.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Testimonios de monte adentro: Miriam y Dora explican por qué en Quilino la crianza de cabritos es cosa de mujeres",
-      "link": "https://bichosdecampo.com/testimonios-de-monte-adentro-miriam-y-dora-explican-por-que-en-quilino-la-crianza-de-cabritos-es-cosa-de-mujeres/",
-      "fuente": "Bichos de Campo",
-      "categoria": "Agricultura",
-      "bajada": "“Yo prefiero cuidar mis cabras y no irme a trabajar a limpiar una casa”. La frase de una de estas dos productoras caprinas del norte cordobés ayuda a entender l",
-      "fecha": "2026-12-19T11:27:54.000Z",
-      "imagen": "https://bichosdecampo.com/wp-content/uploads/2026/12/Miriam-Chanquia-y-Dora-Avila.00_06_44_04.Imagen-fija001-e1797425266592.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "El Pronóstico Extendido de La Hora del Campo",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdFBoaUpaaUpDR3pMcl81Zzl0Rmw5T3J4Ulc0X0RucXdSRU8taWYyN1U4N25fMHA3Y19tUGp0aS1IbmhlaV9MZUR2NGw4UUFhN2pBY1pjMmVCdkl1c28zM1Y4MXNxc0R6dVpWMllVNFVaa2FUVjJIeXNCQnQxNzhWU1ctVGZSN3U3d2lQX192ZHpwaUIyZmhTRVJR?oc=5",
-      "fuente": "Radio Continental",
-      "categoria": "Clima",
-      "bajada": "El Pronóstico Extendido de La Hora del Campo&nbsp;&nbsp;",
-      "fecha": "2026-12-19T11:00:00.000Z",
-      "imagen": "https://www.continental.com.ar/adjuntos/1200/continental/2026/12/zzz-foto-tiempo-0817546381.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Realicó amaneció con 28 milímetros de lluvia tras una madrugada de intensa actividad eléctrica",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdEU5S2dYX1RJc0NFOHExWEZQV0NHYjBCYmNuOXFSNHJadkZGMWpqak9xaUxkWkhLX25landjcjc3R2tNNU1nNmg1cVZSaTB6bmh6RVRNRGxkY3NKV083d3hjLUt2NHZQS3QyZ3VMZE1rVnA3Q1VMLVdyWmZzZnJ0YnVRLUtQRjdCVC1TV2N5VWs2UG8zU0RPSFI4aHBuVnN2N2tlYURPdFF2VjZ4X1NOeThKWnkyN3VhbXZiWGV3eDVwMXhX0gG8AUFVX3lxTE5VMHpaYWMyNm9ra2VYTDJNVGVKeDJwaGRXS1Y3bjQ0RmtBeXdWM1hKVGJPTmN4NFk5aTdHQmItVXMtU1RfSjFvSW5sV2FsUG9HVzR6ejREbVluQzZRTFJRb0xRdEdwQnJwYmFjNER1MUt0WWc5SmNETzVRdDRtVXZKR25FRV94ZmlSZGY4OFB3aEpNWmFaTTJPYWIzblhHbGxKS3lxSG1Ld2tuVDFadmxWb2xZellZTGRVUjhZ?oc=5",
-      "fuente": "InfoTec 4.0",
-      "categoria": "Clima",
-      "bajada": "Realicó amaneció con 28 milímetros de lluvia tras una madrugada de intensa actividad eléctrica&nbsp;&nbsp;",
-      "fecha": "2026-12-19T10:57:00.000Z",
-      "imagen": null,
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Un Brangus de Córdoba fue elegido campeón mundial de la raza",
-      "link": "https://www.decamponoticias.com/brangus-argentino-campeon-mundial/",
-      "fuente": "deCampoNoticias",
-      "categoria": "Agricultura",
-      "bajada": "Un toro Brangus de la Cabaña El Porvenir fue consagrado como campeón mundial de la raza.",
-      "fecha": "2026-12-19T10:10:00.000Z",
-      "imagen": "https://www.decamponoticias.com/wp-content/uploads/2026/12/Brangus-Toro.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Clima en Río Cuarto hoy: cuál es el pronóstico del tiempo para el 19 de diciembre de 2026",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbnZuX0JqY1o1UlppNW8zQmlGa3V3dGxMaDl4elp6TWFiOUcxZHB6VkhoSS1JVG51NEYtaDRMemhCRlBCTDk3djFKUDNOTld0QU9qS3M5aDAwN0Fid1N4YXpDVUdWRVJzeEl0UnY4RktoQlg2VGx2ZGdTUDAxWk9hell0Si0zUlFqLUNidjN4ZmpWSDlJUXhzaW9SWjhvZlFzT1c1OHFZRTlpWVp5ZExFeS1oU1dacnJRYUJSZWszWmJYY2swZTcxZnR0RDRyQkpzanBCaFBZYjBBdTF6ejhBSEd5eHpUbXp2TEE?oc=5",
-      "fuente": "La Nación",
-      "categoria": "Clima",
-      "bajada": "Clima en Río Cuarto hoy: cuál es el pronóstico del tiempo para el 19 de diciembre de 2026&nbsp;&nbsp;",
-      "fecha": "2026-12-19T10:00:00.000Z",
-      "imagen": "https://www.lanacion.com.ar/resizer/v2/el-pronostico-del-tiempo-para-rio-cuarto-para-el-6WU5XA3ZG5EBRLVY6CPKJIAUNA.jpg?auth=1bc2bc2f7e72db90981ba8dcc254f45febf7a49c5837bedafe5d9aba8ab0ed08&width=1200&height=800&quality=70&smart=true",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Ley de Biocombustibles: La Pampa Húmeda se une por el Agro por primera vez",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHQ2MnhLQmphTnJYR1NRWGxoVmpzeVh2ekpzOEsyWm0ybWNud1VXbC1pb3dBVUZudzllZC1IQWRZaTRwcXZCOU90bVlaMExyeTBFLWswQmxWOHA1MnhqeEpJSTJjQmlua1pTaGMtVmFFbExUaGFlTVVlWlBtcmw4bzkxUDlZYmItWnFIeGdacm9BQ3dIOFV1WDdmV3h0X282WHk3QWJWakFFZTBJemc?oc=5",
-      "fuente": "Rosario Finanzas",
-      "categoria": "Agricultura",
-      "bajada": "Ley de Biocombustibles: La Pampa Húmeda se une por el Agro por primera vez&nbsp;&nbsp;",
-      "fecha": "2026-12-19T08:52:00.000Z",
-      "imagen": "https://rosariofinanzas.ar/api/og?title=Ley%20de%20Biocombustibles%3A%20La%20Pampa%20H%C3%BAmeda%20se%20une%20por%20el%20Agro%20por%20primera%20vez&category=Econom%C3%ADa&source=La%20Naci%C3%B3n%20Econom%C3%ADa",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "El reverso del ¡boom! ganadero argentino: La industria de semillas forrajeras cierra un año pésimo",
-      "link": "https://bichosdecampo.com/el-reverso-del-boom-ganadero-argentino-la-industria-de-semillas-forrajeras-cierra-un-ano-pesimo/",
-      "fuente": "Bichos de Campo",
-      "categoria": "Agricultura",
-      "bajada": "Mientras que muchos artículos y comunicados oficiales hablaron en el transcurso del 2026 del buen momento de la ganadería, un sector clave de la cadena de valor",
-      "fecha": "2026-12-19T05:24:39.000Z",
-      "imagen": "https://bichosdecampo.com/wp-content/uploads/2026/12/forrajeras.png",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "La flamante norma abre una oportunidad para agregar valor y competitividad al maíz del NOA",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3ZhdEt5RWd2UXV5WGJwMVdsZXliVHVZYW9YY2ptSXlLSHpDQVB6QWdqM1NrZ3ZfekFpZW5aOGtqejd0bU51WGZUTjcxZTByWlhNNUtRSGF3T0hZQXFLell4bS16RDZXTW5wR0R6SUpQQkR5SGpHeVVvaGVKVDh3Y2xwTnlZY3h0RFZUSFFaNWstVDRlUlNOWTVNSGYxQURrcWxzRzlVYVlMM3JxR1N2MUdidjNYQ2ZSenlrM2kzLTNDdEx3dzhUNkw5QnDSAdIBQVVfeXFMUERTTUlaQ013Zi1vVGxPWTl1ZExBM3ZmdWdXSFItMHhxa0ZxVVQ4TGY0b1V6eS1HOHpLSnBEaHJ4UFZXVHNqOW1ySGVaV1Z1WF9RM3JrUUNtdGxjTnJMamg5bzVhM1FfeE56NHV1b3dBYnQ3ZEl0aWlPWEMtOTZfODNqTWZReHhLVUY1V2dxQmlIMl9xMU5SeHdkWWJtUGE2RENCaFNtemN2bWtlM0YxY1NyckVLcmRIdC1adlNoc3A5eXBZWG5ZZW9tbmVtdFBpTGtn?oc=5",
-      "fuente": "La Gaceta",
-      "categoria": "Agricultura",
-      "bajada": "La flamante norma abre una oportunidad para agregar valor y competitividad al maíz del NOA&nbsp;&nbsp;",
-      "fecha": "2026-12-19T03:16:28.000Z",
-      "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/18/flamante-norma-abre-oportunidad-para-agregar-valor-competitividad-al-maiz-noa-1167623-183709.jpg",
-      "intentosImagen": 1
-    },
-    {
-      "titulo": "Soja: ya se sembró el 68% de las 17 millones de hectáreas proyectadas",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZTdPd2wzYm9FV0g5M2luNjF4ZEdoZDNoRXhKelVsWGk1a0lQMUVZejIycDJLRThGZjdMYTZiY01BNHA3dTI3UHlfRG00SXFNZGpuWXg4X1VpcXVaQXVWLVBUVXQ4bWMyTC16RFpYaDR4WkUzbHNETV8tTHBmRElFM2Zfdk5BbFpNaFYtM0JsUzVHR0tXQVhSMjNxMUlNY1VTbXpwemlCUkpGVzJTa05uSEZVcDN2bmZMdEHSAb8BQVVfeXFMUHgxZHluMWtCTjNWUXJBYjRRYTFIM2JyVWZncUFEY0tPOXBQOXk0YzViZDV3ZXFiVHZGbDZmbEF5SkRCaXVKR29wSGxrME5IQlVrWDFFWk1GSW4zSEZyd2xFeEVHc1hHeTFNa3NfNTVsNVc0bGF4aEFiTmVvcmxqRFI0akZjSWNaa0lEdjkweEx5VDhTLWlTeUh4Mk5OU1FFVy1mc2RpQU5sZ2l2V3k2NXVpYy1oVEZfd2Z4c0NYTnc?oc=5",
-      "fuente": "La Gaceta",
-      "categoria": "Agricultura",
-      "bajada": "Soja: ya se sembró el 68% de las 17 millones de hectáreas proyectadas&nbsp;&nbsp;",
-      "fecha": "2026-12-19T03:00:00.000Z",
-      "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/19/1167621_202612181825280000001.jpg",
       "intentosImagen": 1
     }
   ],
@@ -345,13 +344,13 @@
       "fecha": "2026-12-16T03:30:46Z"
     },
     {
-      "videoId": "UzV2_WgMSws",
-      "titulo": "#jesusmaria #2027 #festival",
-      "link": "https://www.youtube.com/watch?v=UzV2_WgMSws",
-      "miniatura": "https://i.ytimg.com/vi/UzV2_WgMSws/hqdefault.jpg",
+      "videoId": "4pAcEtEfzcM",
+      "titulo": "Cantando con un gran público presente!",
+      "link": "https://www.youtube.com/watch?v=4pAcEtEfzcM",
+      "miniatura": "https://i.ytimg.com/vi/4pAcEtEfzcM/hqdefault.jpg",
       "canal": "CAMPA STREAMING",
       "categoria": "Humor",
-      "fecha": "2026-12-17T12:35:40Z"
+      "fecha": "2026-12-20T17:51:50Z"
     },
     {
       "videoId": "nSMTFx9zOlE",
@@ -363,22 +362,22 @@
       "fecha": "2026-12-19T13:35:23Z"
     },
     {
-      "videoId": "KNcVa_qlVgs",
-      "titulo": "Canal Rural Noticias | Edición Sábado | 19 DIC",
-      "link": "https://www.youtube.com/watch?v=KNcVa_qlVgs",
-      "miniatura": "https://i.ytimg.com/vi/KNcVa_qlVgs/hqdefault.jpg",
+      "videoId": "mgvGNLD0ioI",
+      "titulo": "Canal Rural Noticias | 2º Edición | 21 DIC",
+      "link": "https://www.youtube.com/watch?v=mgvGNLD0ioI",
+      "miniatura": "https://i.ytimg.com/vi/mgvGNLD0ioI/hqdefault.jpg",
       "canal": "Canal Rural",
       "categoria": "Noticias",
-      "fecha": "2026-12-20T01:30:04Z"
+      "fecha": "2026-12-21T18:31:50Z"
     },
     {
-      "videoId": "j2ypepwBI3M",
-      "titulo": "Bichos de Campo Tv: La ruta de la soja",
-      "link": "https://www.youtube.com/watch?v=j2ypepwBI3M",
-      "miniatura": "https://i.ytimg.com/vi/j2ypepwBI3M/hqdefault.jpg",
+      "videoId": "IAHim9J9P0k",
+      "titulo": "Matías Contardi, analista de mercados internacionales de la Bolsa de Comercio de Rosario",
+      "link": "https://www.youtube.com/watch?v=IAHim9J9P0k",
+      "miniatura": "https://i.ytimg.com/vi/IAHim9J9P0k/hqdefault.jpg",
       "canal": "Bichos de Campo",
       "categoria": "Noticias",
-      "fecha": "2026-12-18T21:30:09Z"
+      "fecha": "2026-12-21T19:41:08Z"
     },
     {
       "videoId": "w92GvOkp06w",
@@ -399,13 +398,13 @@
       "fecha": "2026-12-17T19:44:05Z"
     },
     {
-      "videoId": "V_8adVdMqsE",
-      "titulo": "EZEQUIEL GESUALDI -Pte. de VICAR GANADERA S.A. -DICIEMBRE 2026 -",
-      "link": "https://www.youtube.com/watch?v=V_8adVdMqsE",
-      "miniatura": "https://i.ytimg.com/vi/V_8adVdMqsE/hqdefault.jpg",
+      "videoId": "Q6Wfaz_uC38",
+      "titulo": "NAHUEL RUIZ -Rpte. de NÉSTOR HUGO FUENTES S.A. en ALGARROBO del ÁGUILA -L.P.- DIC. 2026 -",
+      "link": "https://www.youtube.com/watch?v=Q6Wfaz_uC38",
+      "miniatura": "https://i.ytimg.com/vi/Q6Wfaz_uC38/hqdefault.jpg",
       "canal": "De Frente al Campo",
       "categoria": "Noticias",
-      "fecha": "2026-12-19T22:49:48Z"
+      "fecha": "2026-12-21T14:27:12Z"
     }
   ]
 }
